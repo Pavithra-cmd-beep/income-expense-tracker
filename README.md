@@ -44,3 +44,6 @@ ChatGPT was used as a learning and development assistant to understand HTML, CSS
 
 ## Author
 Student Project – Income & Expense Tracker
+## Project Screenshot
+
+![Income and Expense Tracker Dashboard](screenshots/dashboard.png)
